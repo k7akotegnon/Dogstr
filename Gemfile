@@ -65,4 +65,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "faker", "~> 2.20"
+gem "faker", "~> 3.8"
