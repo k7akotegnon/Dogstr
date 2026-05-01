@@ -1,24 +1,16 @@
-# README
+# Dogstr - La plateforme des Dogsitters (S5J4)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## 📝 Présentation
+Dogstr est une application back-end permettant de gérer des promenades de chiens (`Strolls`). Elle illustre parfaitement l'utilisation de tables de jointure pour lier des `Dogsitters` et des `Dogs` au sein de différentes `Cities`.
 
-Things you may want to cover:
+## 🚀 Guide de démarrage
+Comportement attendu pour faire tourner l'app :
 
-* Ruby version
+1. **Installation :** `bundle install`
+2. **Migration :** `rails db:migrate` (Crée les tables `dogs`, `dogsitters`, `strolls` et `cities`).
+3. **Données de test :** `rails db:seed` (Peuple la base avec des noms de chiens et de promeneurs aléatoires).
 
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## 🔍 Vérification
+Lancez `rails c` et testez la relation :
+```ruby
+Dogsitter.first.dogs # Affiche la liste des chiens promenés par le premier sitter
